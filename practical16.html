@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+        }
+        .form {
+            background-color: white;
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid black;
+        }
+        h2 {
+            color: blue;
+        }
+        /* Pseudo-class */
+        input:focus {
+            background-color: lightblue;
+        }
+        /* Pseudo-class */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+        /* Pseudo-element ::before */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+        /* Pseudo-element ::after */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+        /* Pseudo-element */
+        p::first-letter {
+            color: red;
+            font-size: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form">
+        <h2>Student Registration</h2>
+        <p>Enter your details below</p>
+        <input type="text" placeholder="Enter Name">
+        <br><br>
+        <input type="email" placeholder="Enter Email">
+        <br><br>
+        <button>Register</button>
+    </div>
+
+</body>
+</html>
