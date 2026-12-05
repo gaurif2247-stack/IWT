@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+    <header>
+        <h1>🎓 Chitkara University</h1>
+        <h2>Online Student Registration Portal</h2>
+        <p>Please fill out the form below to complete your registration.</p>
+    </header>
+       <hr>
+    <form action="#" method="POST">
+        <!-- Text Fields -->
+        <label>Full Name: <input type="text" name="fullname" required></label><br><br>
+        <label>Email: <input type="email" name="email" required></label><br><br>
+        <!-- Password Field -->
+        <label>Password: <input type="password" name="password" required></label><br><br>
+        <hr>
+        <!-- Radio Buttons -->
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female<br><br>
+        <hr>
+        <!-- Dropdown List -->
+        <label>Course: 
+            <select name="course" required>
+                <option value="">--Select Course--</option>
+                <option value="cs">Computer Science</option>
+                <option value="ba">Business Administration</option>
+                <option value="ece">electronics</option>
+            </select>
+        </label><br><br>
+        <hr>
+        <!-- Checkboxes -->
+        <label>Interests:</label>
+        <input type="checkbox" name="interests" value="Coding"> coding<br><br>
+        <input type="checkbox" name="interests" value="Sports"> Sports<br><br>
+        <input type="checkbox" name="interests" value="Arts">Arts<br><br>
+        <input type="checkbox" name="interests" value="somethingelse">somethingelse<br><br>
+        <hr>
+        <!-- Text Area -->
+        <label>Address:<br>
+            <textarea name="address" rows="3" cols="30"></textarea>
+        </label><br><br>
+        <hr>
+        <!-- Agreement Checkbox -->
+        <label><input type="checkbox" name="terms" required> I agree to the college policies and confirm that all details provided are correct.</label><br><br>
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
