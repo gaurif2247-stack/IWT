@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            margin: 0;
+        }
+        h1 {
+            text-align: center;
+            color: brown;
+        }
+        /* Flexbox Container */
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            padding: 20px;
+        }
+        /* Food Cards */
+        .food {
+            background-color: burlywood;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border: 2px solid brown;
+            border-radius: 10px;
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 200px;
+        }  .food img {
+            width: 150px;
+            height: 120px;
+        }       .food h2 {
+            color: brown;
+        }    .price {
+            color: green;
+            font-weight: bold;
+        }
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }        .food {
+                width: 90%;
+                flex: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Food Menu</h1>
+    <div class="menu">
+        <div class="food">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza.</p>
+            <p class="price">₹950</p>
+        </div>
+        <div class="food">
+            <img src="https://www.lurch.de/media/b5/4c/70/1693989554/burger-classic-cheese-rezept.jpg?ts=1753774543" alt="Burger">
+            <h2>Burger</h2>
+            <p>Fresh and tasty burger.</p>
+            <p class="price">₹510</p>
+        </div>
+        <div class="food">
+            <img src="https://www.cubesnjuliennes.com/wp-content/uploads/2023/11/Vegetable-Pasta-Recipe-1.jpg" alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Creamy white sauce pasta.</p>
+            <p class="price">₹566</p>
+        </div>
+        <div class="food">
+            <img src="https://smithakalluraya.com/wp-content/uploads/2017/07/avocado-sandwich.jpg" alt="Sandwich">
+            <h2>Sandwich</h2>
+            <p>Fresh vegetable sandwich.</p>
+            <p class="price">₹378</p>
+        </div>
+    </div>
+</body>
+</html>
