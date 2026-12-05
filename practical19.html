@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- Responsive Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">EduPulse Portal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" href="#stats">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#submit">Submit Work</a></li>
+        </ul>
+        <span class="navbar-text text-white small">Aarav Sharma (23BCE1048)</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+
+    <!-- Responsive Grid & Summary Cards -->
+    <div id="stats" class="row g-3 mb-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h6 class="text-muted">CGPA</h6>
+            <h3 class="fw-bold mb-0">8.94 / 10</h3>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h6 class="text-muted">Attendance</h6>
+            <h3 class="fw-bold text-success mb-0">86.4%</h3>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h6 class="text-muted">Semester Fee</h6>
+            <h3 class="fw-bold mb-0">₹85,000 <span class="badge bg-success fs-6">Paid</span></h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Course Cards Grid -->
+    <h5 id="courses" class="fw-bold mb-3">Enrolled Courses</h5>
+    <div class="row g-3 mb-4">
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">CS301: Operating Systems</h5>
+            <p class="card-text text-muted small">Faculty: Dr. Meera Krishnan | Attendance: 88%</p>
+            <button class="btn btn-outline-primary btn-sm">View Notes</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">CS302: Database Management</h5>
+            <p class="card-text text-muted small">Faculty: Prof. Rajesh Verma | Attendance: 84%</p>
+            <button class="btn btn-outline-primary btn-sm">View Notes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Submission Form -->
+    <div id="submit" class="card shadow-sm">
+      <div class="card-body">
+        <h5 class="card-title fw-bold mb-3">Assignment / Query Form</h5>
+        <form onsubmit="event.preventDefault(); alert('Submitted successfully!'); this.reset();">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Subject</label>
+              <select class="form-select" required>
+                <option value="">Choose...</option>
+                <option>Operating Systems</option>
+                <option>Database Management</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Title</label>
+              <input type="text" class="form-control" placeholder="e.g., Lab Assignment 4" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Remarks</label>
+              <textarea class="form-control" rows="2" placeholder="Enter details..." required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary">Submit</button>
+              <button type="reset" class="btn btn-secondary">Reset</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
