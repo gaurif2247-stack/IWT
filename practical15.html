@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgrey;
+        }     header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+            font-size: 2vw;
+        }        .news {
+            background-color: white;
+            width: 80%;
+            margin: 3vh auto;
+            padding: 2rem;
+            border-radius: 10px;
+        }        h2 {
+            color: navy;
+        }  /* Tablet Breakpoint */
+        @media (max-width: 768px) {
+            header {
+                font-size: 4vw;
+            }     .news {
+                width: 85%;
+                padding: 1rem;
+            }
+        }
+        /* Mobile Breakpoint */
+        @media (max-width: 480px) {
+            header {
+                font-size: 5vw;
+            }     .news {
+                width: 90%;
+                padding: 10px;
+            }
+        }    </style>
+</head>
+<body>
+    <header>
+        <h1>Daily News</h1>
+    </header>
+    <div class="news">
+        <h2>Technology News</h2>
+        <p>Technology is changing the world.
+        New inventions are making our lives easier.</p>
+    </div>
+    <div class="news">
+        <h2>Sports News</h2>
+        <p>India wins an exciting cricket match.
+        Fans celebrate the victory.</p>
+    </div>
+</body>
+</html>
