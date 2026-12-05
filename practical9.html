@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Student Portal</title>
+  <style>
+    /* Basic clean styling */
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #333; }
+    header { background: #004080; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: white; margin-left: 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+    .card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    h2 { margin-top: 0; color: #004080; }
+    .btn { background: #004080; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+    .btn:hover { background: #003366; }
+    input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }    
+    /* Feedback Message Box */
+    .feedback-msg { background: #d4edda; color: #155724; padding: 10px; border-radius: 4px; display: none; margin-bottom: 15px; font-weight: bold; }    
+    /* Timetable Table */
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align: left; }
+    th { background: #f1f1f1; }
+  </style>
+</head>
+<body>
+  <!-- Navigation Menu -->
+  <header>
+    <h1>Student Portal</h1>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#classes">Classes</a>
+      <a href="#support">Helpdesk</a>
+    </nav>
+  </header>
+  <div class="container">
+    <!-- Section 1: Dashboard -->
+    <div id="dashboard" class="card">
+      <h2>Welcome, Gauri Singh 👋</h2>
+      <p>Here is your quick academic summary:</p>
+      <ul>
+        <li><strong>Attendance:</strong> 88% (Safe)</li>
+        <li><strong>CGPA:</strong> 8.5</li>
+        <li><strong>Pending Tasks:</strong> 1 Assignment</li>
+      </ul>
+    </div>
+    <!-- Section 2: Class Timetable -->
+    <div id="classes" class="card">
+      <h2>Today's Timetable</h2>
+      <table>
+        <tr>
+          <th>Time</th>
+          <th>Subject</th>
+          <th>Room</th>
+        </tr>
+        <tr>
+          <td>09:30 AM</td>
+          <td>C programming</td>
+          <td>Lab 3</td>
+        </tr>
+        <tr>
+          <td>11:00 AM</td>
+          <td>Information Technology</td>
+          <td>Hall 2</td>
+        </tr>
+      </table>
+    </div>
+    <!-- Section 3: Helpdesk Form & Feedback -->
+    <div id="support" class="card">
+      <h2>Student Helpdesk Form</h2>  
+      <!-- Instant Feedback Banner -->
+      <div id="feedbackBox" class="feedback-msg">✅ Success! Your support ticket has been submitted.</div>
+      <form id="supportForm" onsubmit="handleFormSubmit(event)">
+        <label for="category">Select Issue Type:</label>
+        <select id="category">
+          <option value="Attendance">Attendance Correction</option>
+          <option value="Exam">Exam Hall Ticket</option>
+          <option value="Other">General Query</option>
+        </select>
+        <label for="message">Describe Your Issue:</label>
+        <textarea id="message" rows="3" placeholder="Type details here..." required></textarea>
+   <button type="submit" class="btn">Submit Ticket</button>
+      </form>
+    </div>
+  </div>
+  <!-- Simple JavaScript for Form Feedback -->
+  <script>
+    function handleFormSubmit(event) {
+      event.preventDefault(); // Stops page from refreshing
+      // Show success feedback box
+      const feedback = document.getElementById('feedbackBox');
+      feedback.style.display = 'block';
+
+      // Clear the form input
+      document.getElementById('supportForm').reset();
+      // Hide the feedback message automatically after 3.5 seconds
+      setTimeout(() => {
+        feedback.style.display = 'none';
+      }, 3500);
+    }
+  </script>
+</body>
+</html>
