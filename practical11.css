@@ -1,0 +1,39 @@
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    color: black;
+    margin: 0;
+    padding: 20px;
+}    header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 1.5rem; /* rem unit */
+    margin-bottom: 20px;
+}
+/* Typography & Units */
+h1 {
+    font-size: 2.2rem;
+    margin: 0;
+}  .subtitle {
+    font-size: 1.1em; /* em unit */
+    color: lightyellow;
+}
+main {
+    width: 80%; /* percentage unit */
+    max-width: 700px;
+    margin: 0 auto;
+}
+/* Basic Text Styling */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+}
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: darkslategray;
+}
