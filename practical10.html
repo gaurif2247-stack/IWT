@@ -1,0 +1,140 @@
+:<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - Student Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: darkslategray;
+            background-color: whitesmoke;
+            margin: 0;
+            padding: 0;
+        }
+        /* Skip link for keyboard/screen reader users */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: black;
+            color: white;
+            padding: 8px;
+            z-index: 100;
+        }   .skip-link:focus {
+            top: 0;
+        }     header {
+            background: white;
+            border-bottom: 1px solid lightgray;
+            padding: 1rem;
+        }        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 1.5rem;
+        }     nav a {
+            text-decoration: none;
+            color: blue;
+            font-weight: bold;
+        }   /* Clear, high-contrast focus styles for keyboard navigation */
+        a:focus, button:focus, input:focus, textarea:focus {
+            outline: 3px solid gold;
+            outline-offset: 2px;
+        }    main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        } .card {
+            background: white;
+            border: 1px solid lightgray;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 4px;
+        }       .card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-top: 1rem;
+        }   form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }    label {
+            font-weight: bold;
+        }        input, textarea, button {
+            padding: 0.75rem;
+            font-size: 1rem;
+            border: 1px solid silver;
+            border-radius: 4px;
+            width: 100%;
+            box-sizing: border-box;
+        }    button {
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }    button:hover {
+            background-color: darkblue;
+        }      footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: white;
+            border-top: 1px solid lightgray;
+            margin-top: 2rem;
+        }    </style>
+</head>
+<body>
+    <!-- Skip Link for Keyboard Navigation -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <!-- Header & Semantic Navigation -->
+    <header>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#home" aria-current="page">Home</a></li>
+                <li><a href="#announcements">Announcements</a></li>
+                <li><a href="#contact">Contact Support</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main Content Area -->
+    <main id="main-content">
+        <section id="home" class="card">
+            <h1>Welcome to CampusConnect</h1>
+            <p>Your centralized hub for college updates, events, and student support services.</p>
+            <img src="student-library.jpg" alt="Two students studying together with laptops inside the college library">
+        </section>
+        <section id="announcements" class="card">
+            <h2>Latest Announcements</h2>
+            <article>
+                <h3>Semester Exam Schedule Released</h3>
+                <p>The timetable for the upcoming end-semester examinations is now available on the student portal.</p>
+            </article>
+        </section>
+        <section id="contact" class="card">
+            <h2>Student Support Inquiry</h2>
+            <form action="#" method="POST">
+                <div>
+                    <label for="student-name">Full Name</label>
+                    <input type="text" id="student-name" name="studentName" required aria-required="true">
+                </div>
+                <div>
+                    <label for="student-email">Email Address</label>
+                    <input type="email" id="student-email" name="studentEmail" required aria-required="true">
+                </div>
+                <div>
+                    <label for="student-message">Your Message or Query</label>
+                    <textarea id="student-message" name="studentMessage" rows="4" required aria-required="true"></textarea>
+                </div>
+                <button type="submit">Submit Inquiry</button>
+            </form>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CampusConnect College Portal. All rights reserved.</p>
+    </footer>
+</body>
+</html>
