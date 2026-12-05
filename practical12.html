@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <style>
+        /* 1. Element Selector */
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+        }
+        /* 2. Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            width: 350px;
+            margin: auto;
+        }
+        /* 3. ID Selector */
+        #student-name {
+            color: blue;
+        }
+        /* 4. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid green;
+            padding: 5px;
+        }
+        /* 5. Combined Selector */
+        .profile p {
+            color: darkgreen;
+        }
+        /* 6. Specificity */
+        p {
+            color: red;
+        }      .highlight {
+            color: purple;
+        }     #special {
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile">
+        <!-- ID is used here -->
+        <h2 id="student-name">Gauri Singh</h2>
+        <p>Course: Computer Science</p>
+        <p>Year: First Year</p>
+        <p>College Student</p>
+    <p class="highlight" id="special">
+            I am a hardworking student!
+        </p>
+        <h3>Contact Me</h3>
+        <input type="text" placeholder="Enter your email">
+    </div>
+</body>
+</html>
