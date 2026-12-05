@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card</title>
+
+    <style>
+        /* Apply box-sizing to all elements */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            background-color: lightgrey;
+            font-family: Arial;
+        }
+        /* Product Card */
+        .card {
+            width: 300px;
+            height: 380px;
+            background-color: white;
+            border: 2px solid black;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        /* Product Image */
+        .card img {
+            width: 150px;
+            height: 120px;
+        }
+        /* Product Name */
+        h2 {
+            color: blue;
+        }
+        /* Price */
+        .price {
+            color: green;
+            font-size: 20px;
+        }
+        /* Button */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="https://placehold.co/150x120?text=Laptop"
+             alt="Laptop">
+        <h2>HP Laptop</h2>
+        <p>Powerful laptop for students and coding.</p>
+        <p class="price">₹85,000</p>
+        <button>Buy Now</button>
+    </div>
+</body>
+</html>
