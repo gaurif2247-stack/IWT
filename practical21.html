@@ -1,41 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>College Event</title>
-    <link rel="stylesheet" href="practical21.css">
+  <meta charset="UTF-8">
+  <!-- Responsive: viewport meta is required for mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Fest 2026 - College Event</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>College Events 2026</h1>
-    <p>Explore events and activities</p>
-</header>
+  <header class="header">
+    <h1>Tech Fest 2026</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <a href="#video">Video</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<section class="events">
-    <div class="card">
-        <img src="event1.jpg" alt="Cultural Event" loading="lazy">
-        <h2>Cultural Fest</h2>
-        <p>Enjoy music, dance and performances.</p>
+  <!-- Banner: width/height stop layout shift; fetchpriority speeds up LCP -->
+  <section class="banner">
+    <img src="https://www.chitkara.edu.in/wp-content/uploads/2025/04/Xpect-banner.jpg" alt="Annual Tech Fest 2026" width="600" height="200" fetchpriority="high">
+  </section>
+
+  <section id="about" class="section">
+    <h2>About the Event</h2>
+    <p>Join us on 15-17 March for three days of competitions, music, sports and workshops.</p>
+  </section>
+
+  <section id="events" class="section">
+    <h2>Events</h2>
+    <div class="gallery">
+      <!-- Below-the-fold images: lazy loading saves bandwidth -->
+      <div class="card">
+        <img src="https://thumbs.dreamstime.com/b/dance-party-poster-template-concert-dj-party-festival-flyer-design-template-people-crowd-background-vector-dance-party-106406489.jpg" alt="Dance Night" width="400" height="300" loading="lazy" decoding="async">
+        <h3>Dance Night</h3>
+      </div>
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkqYzlifms8yEApjdcZ2gj2UPaZnSew8pL-C0sVF5I8khbD7ARAPj0ac9N&s=10" alt="Hackathon" width="200" height="150" loading="lazy" decoding="async">
+        <h3>Hackathon</h3>
+      </div>
+      <div class="card">
+        <img src="https://www.chitkara.edu.in/wp-content/uploads/2025/11/Musical-Night-12th-October-2025-banner.jpg" alt="Music Concert" width="200" height="150" loading="lazy" decoding="async">
+        <h3>Music Concert</h3>
+      </div>
+      <div class="card">
+        <img src="https://www.chitkara.edu.in/wp-content/uploads/2024/07/Annual-Sports-Meet-banner.jpg" alt="Sports Meet" width="200" height="150" loading="lazy" decoding="async">
+        <h3>Sports Meet</h3>
+      </div>
     </div>
+  </section>
 
-    <div class="card">
-        <img src="event2.jpg" alt="Sports Event" loading="lazy">
-        <h2>Sports Day</h2>
-        <p>Participate in exciting sports activities.</p>
-    </div>
+  <section id="video" class="section">
+    <h2>Promo Video</h2>
+    <!-- preload="none" + poster: video loads only when user clicks play
+         muted + playsinline: needed for Safari/iOS -->
+    <video controls preload="none" poster="images/poster.jpg" muted playsinline>
+      <source src="video/promo.webm" type="video/webm">
+      <source src="video/promo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
 
-    <div class="card">
-        <img src="event3.jpg" alt="Technical Event" loading="lazy">
-        <h2>Tech Fest</h2>
-        <p>Showcase your technical skills.</p>
-    </div>
-</section>
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: techfest@college.edu | Phone: 98765 43210</p>
+  </section>
 
-<footer>
-    <p>© 2026 College Events</p>
-</footer>
+  <footer class="footer">
+    <p>&copy; 2026 College Name. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>
